@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spark - Daily Prompt</title>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Auth Bar -->
+  <div class="auth-bar">
+    <span id="auth-greeting">Not logged in</span>
+    <button id="login-btn">Login</button>
+    <button id="register-btn">Register</button>
+    <button id="logout-btn" style="display: none;">Logout</button>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <i class="fa-solid fa-calendar-days"></i>
+    </div>
+    <div class="nav-center">
+      <div class="logo-placeholder">Spark</div>
+    </div>
+    <div class="nav-right">
+      <i class="fa-solid fa-bars"></i>
+    </div>
+  </nav>
+
+  <!-- Date and Prompt -->
+  <section class="prompt-container">
+    <div class="date">May 26th</div>
+    <div class="prompt">
+      A mysterious package arrives at your door with no return address. Inside is a single object that seems ordinary—until you touch it. What happens next?
+    </div>
+  </section>
+
+  <!-- Response Type Bar -->
+  <div class="response-bar">
+    <div class="response-option active" data-type="text">
+      <i class="fa-solid fa-font"></i>
+    </div>
+    <div class="response-option" data-type="video">
+      <i class="fa-solid fa-video"></i>
+    </div>
+    <div class="response-option" data-type="audio">
+      <i class="fa-solid fa-microphone"></i>
+    </div>
+    <div class="response-option" data-type="draw">
+      <i class="fa-solid fa-pencil"></i>
+    </div>
+  </div>
+
+  <!-- Side-by-side layout -->
+  <section class="side-by-side-container">
+    <!-- User Response Input -->
+    <div class="user-input-area"></div>
+
+    <!-- Community Feed -->
+    <div class="responses-feed">
+      <h2>Community Responses</h2>
+    </div>
+  </section>
+
+  <!-- Modal for login/register -->
+  <div id="auth-modal" class="modal hidden">
+    <div class="modal-content">
+      <h2 id="modal-title">Login</h2>
+      <input type="text" id="modal-username" placeholder="Username" />
+      <input type="password" id="modal-password" placeholder="Password" />
+      <div class="modal-buttons">
+        <button id="modal-submit">Submit</button>
+        <button id="modal-switch">Switch to Register</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
